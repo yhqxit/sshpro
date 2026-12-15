@@ -1,12 +1,12 @@
 {
-  "version": "2.4.12",
-  "downloadURL": "https://yhqxit.github.io/sshpro/dmgs/SSHPro-2.4.12.dmg",
+  "version": "2.4.13",
+  "downloadURL": "https://yhqxit.github.io/sshpro/dmgs/SSHPro-2.4.13.dmg",
   "pageURL": "https://yhqxit.github.io/sshpro/",
-  "sha256": "5a6db2da95b35abf45916da31654b726db8d2f2691fe307a2ab77231e8515e80",
-  "sizeBytes": 6665882,
+  "sha256": "93270dd6adb000d9ffb68a574ffe8a15083fe507b1a744fa6388c50d233cb420",
+  "sizeBytes": 6666259,
   "notes": [
-    "连接侧栏支持收起/展开：点侧栏右上角的收起按钮，连接列表变为窄条，终端与 SFTP 区占满窗口；点窄条上的按钮即可恢复，收起状态会被记住",
-    "连接编辑表单优化：输入值统一右对齐，跳板机端口与用户名、端口转发同行字段间距加大",
+    "「授权与激活」面板底部新增「定制合作研发」联系方式：功能定制 / 批量部署 / 私有化集成 / 企业内网工具类合作，邮件标题注明「SSHPro 定制合作」即可",
+    "官网购买页与宣传资料同步新增定制合作说明",
     "升级不影响已激活的 License 与已保存的连接配置"
   ],
   "releasedAt": "2026-12-15"
